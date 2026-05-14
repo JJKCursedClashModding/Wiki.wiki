@@ -81,15 +81,15 @@ These are specials, listed in an array per cursed energy level. Goes up to level
 
 L2 + R2 Attacks
 
-- **Id_AttackSet_SuperCursedEnergy** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks.)
-- **Id_AttackSet_SuperCursedEnergy_Air** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks, airborne variant.)
+- **Id_AttackSet_SuperCursedEnergy** — L2 + R2 Special
+- **Id_AttackSet_SuperCursedEnergy_Air** — L2 + R2 Special in air
 
 ### Extra Attacks
 
 Unsure what these do yet. Crashes the game if you try to use `AutoTransitionKind_CursedEnergy` to transition into them
 
-- **Id_ExtraAttack_1** — Unknown (AI - Possible description: Foreign key to another DataTable or asset row; suffix suggests extra attack 1.)
-- **Id_ExtraAttack_2** — Unknown (AI - Possible description: Foreign key to another DataTable or asset row; suffix suggests extra attack 2.)
+- **Id_ExtraAttack_1** — Extra attack. Seems to be Action/BehaviourController specific
+- **Id_ExtraAttack_2** — Extra attack. Seems to be Action/BehaviourController specific
 
 ***
 
