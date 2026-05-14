@@ -15,6 +15,8 @@ So the hierarchy for attacks goes like: Action -> AttackSet -> Attack -> Damage
 For both Attack and Damage tables, each character has their attacks in one of the five files. This file "index" stays consistent across files. For example, if a characters attack is in AttackDataTable2.json, then his damage will also be in DamageDataTable2.json, and his dash will be in ActionDashDataTable2.json, etc.
 
 
+***
+
 ## ActionDataTable
 
 - **Id_ActionBreakFall** — Attack Knockback recovery (Always CP_010)
@@ -89,11 +91,17 @@ Unsure what these do yet. Crashes the game if you try to use `AutoTransitionKind
 - **Id_ExtraAttack_1** — Unknown (AI - Possible description: Foreign key to another DataTable or asset row; suffix suggests extra attack 1.)
 - **Id_ExtraAttack_2** — Unknown (AI - Possible description: Foreign key to another DataTable or asset row; suffix suggests extra attack 2.)
 
+***
+
 ## AttackSetDataTable
 
 ## AttackDataTable(1-5)
 
 ## DamageDataTable(1-5)
+
+
+***
+
 
 # Movement Related Tables
 
