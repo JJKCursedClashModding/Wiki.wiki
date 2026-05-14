@@ -24,6 +24,25 @@ For both Attack and Damage tables, each character has their attacks in one of th
 
 ## Movement Related Tables
 
+### ActionBreakFallDataTable
+
+### ActionDashDataTable(1-5)
+
+### ActionMoveDataTable
+
+### ActionStepDataTable
+
+
 ## Animation Related Tables
 
+### CharacterAnimationDataTable
+
+### CharacterAnimationSetDataTable
+
 ## Other Character Related Tables
+
+### CharacterDataTable
+### CharacterBaseParameterDataTable
+### CharacterCursedEnergyDataTable
+### CharacterSelectDataTable
+### CharacterImageDataTable
