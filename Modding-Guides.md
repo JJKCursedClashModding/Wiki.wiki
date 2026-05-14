@@ -1,6 +1,6 @@
 
 <details>
-<summary>Introduction to DataTable Modding</summary>
+<summary>Introduction to Data Table Modding</summary>
 
 ## Editing an Attack's Properties
 </details>
