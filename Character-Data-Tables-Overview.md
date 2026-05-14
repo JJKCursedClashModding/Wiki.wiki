@@ -1,5 +1,3 @@
-# Data Tables Overview
-
 ## Attack Related Tables
 
 
