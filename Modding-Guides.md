@@ -2,13 +2,13 @@
 <details>
 <summary>Introduction to Data Table Modding</summary>
 
-## Editing an Attack's Properties
+## Introduction to Data Table Modding
 </details>
 
 <details>
 <summary>Introduction to Mod Kit Modding</summary>
 
-## Editing an Attack's Properties
+## Introduction to Mod Kit Modding
 </details>
 
 <details>
@@ -20,35 +20,35 @@
 <details>
 <summary>Porting Attacks to Other Characters</summary>
 
-## Editing an Attack's Properties
+## Porting Attacks to Other Characters
 </details>
 
 <details>
 <summary>Making an NPC Playable</summary>
 
-## Editing an Attack's Properties
+## Making an NPC Playable
 </details>
 
 <details>
 <summary>Creating a new Character Blueprint (for new costumes/characters)</summary>
 
-## Editing an Attack's Properties
+## Creating a new Character Blueprint (for new costumes/characters)
 </details>
 
 <details>
 <summary>Replacing Existing Blueprints (to override behaviour)</summary>
 
-## Editing an Attack's Properties
+## Replacing Existing Blueprints (to override behaviour)
 </details>
 
 <details>
 <summary>Creating Logic Mods</summary>
 
-## Editing an Attack's Properties
+## Creating Logic Mods
 </details>
 
 <details>
 <summary>Creating Mod Manager Mods</summary>
 
-## Editing an Attack's Properties
+## Creating Mod Manager Mods
 </details>
