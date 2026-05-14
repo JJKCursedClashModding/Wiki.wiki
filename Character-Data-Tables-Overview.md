@@ -71,11 +71,11 @@ These are specials, listed in an array per cursed energy level. Goes up to level
 - **Id_AttackSet_CursedEnergy_Air_1_Auto** — Same as `1_Auto`
 
 
-- **Id_AttackSet_CursedEnergy_2** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks.)
-- **Id_AttackSet_CursedEnergy_2_Auto** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks, auto-combo variant.)
+- **Id_AttackSet_CursedEnergy_2** — R2 Special
+- **Id_AttackSet_CursedEnergy_2_Auto** — Same as `1_Auto`
 
-- **Id_AttackSet_CursedEnergy_Air_2** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks, airborne variant.)
-- **Id_AttackSet_CursedEnergy_Air_2_Auto** — Unknown (AI - Possible description: AttackSetDataTable row for cursed-energy attacks, airborne variant, auto-combo variant.)
+- **Id_AttackSet_CursedEnergy_Air_2** — R2 Special Air
+- **Id_AttackSet_CursedEnergy_Air_2_Auto** — Same as `1_Auto`
 
 ### Super Attacks 
 
